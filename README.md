@@ -1,2 +1,17 @@
-# PROJECT-PYTHON-Treasure-Guessing-Game
-Game sederhana menggunakan python dimana pemain menebak (1-4). Program membuat posisi random dan menampilkan goa kosong dan memberi hasil menang dan kalah
+# Treasure Guessing Game (Python)
+
+NIM: L0325015
+Nama: Adnan Aiman
+
+Game sederhana untuk menebak posisi harta karun. Pemain diberi pilihan 1-4 dan harus menentukan gua mana yang berisi treasure.
+
+## Fitur:
+
+- Random posisi treasure
+- Konfirmasi pilihan pengguna
+- Tampilan gua (array)
+- Menentukan hasil menang / kalah
+
+## Catatan
+
+Proyek ini dibuat sebagai latihan dasar Python untuk logika dan interaksi dengan user.
